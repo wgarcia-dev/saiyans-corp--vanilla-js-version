@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SC - Inicio! 🚀</title>
+
+    <!---- Libraries (css) -->
+    <!---- FontAwesome ---->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="icon" href="assets/images/icon.png" />
+
+    <!----- Css ----->
+    <link rel="stylesheet" href="styles/styles.css" />
+    <link rel="stylesheet" href="styles/z-warriors.css" />
+  </head>
+  <body>
+    <header class="header dark">
+      <div class="header-logo">
+        <img
+          class="header-logo-img"
+          src="./assets/images/logo.jpg"
+          alt="Logo"
+        />
+        <span class="header-logo-title">Saiyans Corp.</span>
+      </div>
+
+      <section class="header-section">
+        <div class="header-section-container">
+          <i class="fa-solid fa-moon header-icon"></i>
+
+          <div class="header-menu" id="toggle_menu">
+            <div class="header-menu-profile">
+              <img
+                class="header-menu-image"
+                src="./assets/images/profile.jpg"
+                alt="Profile"
+              />
+
+              <input type="checkbox" id="header-menu-checkbox" />
+            </div>
+
+            <div class="header-menu-container">
+              <span class="header-menu-span">Login</span>
+              <span class="header-menu-span">Register</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="whatsapp">
+        <div class="whatsapp-button dark">
+          <input type="checkbox" id="whatsapp-button-checkbox" />
+          <i class="fa-brands fa-whatsapp" id="whatsapp-button-icon"></i>
+        </div>
+
+        <div class="whatsapp-form-container dark">
+          <div class="whatsapp-form-info">
+            <h4>Servicio al cliente</h4>
+            <p>
+              ¿Necesitas una sugerencia / ayuda? Contáctate con el administrador
+            </p>
+          </div>
+
+          <form action="#" method="get" id="whatsappForm">
+            <input
+              type="text"
+              class="whatsapp-form-input"
+              id="whatsappInput"
+              placeholder="Enviar tu mensaje ahora"
+              required
+            />
+            <button type="submit" class="whatsapp-form-submit">
+              <i class="fa-solid fa-caret-right"></i>
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <section class="characters">
+        <div class="characters-container"></div>
+
+        <template id="characters-template">
+          <h2 class="characters-name"></h2>
+          <img class="characters-image" src="" alt="" />
+
+          <p>Ki: <span class="characters-ki"></span></p>
+          <p>Max ki: <span class="characters-maxKi"></span></p>
+          <p>Race: <span class="characters-race"></span></p>
+          <p class="characters-description"></p>
+          <button class="characters-btn">Mostrar info</button>
+        </template>
+      </section>
+    </main>
+
+    <dialog id="modal">
+      <h2></h2>
+      <p></p>
+
+      <form method="dialog">
+        <button>Cerrar modal</button>
+      </form>
+    </dialog>
+
+    <script src="scripts/darkmode.js"></script>
+    <script src="scripts/script.js"></script>
+    <script src="scripts/api.js"></script>
+  </body>
+</html>
